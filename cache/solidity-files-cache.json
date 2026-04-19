@@ -1,0 +1,41 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "/Users/ahmadabdulrehman/Desktop/blockchain_Asst3/contracts/AhmadAbdulRehman_SupplyChain.sol": {
+      "lastModificationDate": 1776616627867,
+      "contentHash": "a719a7de3089214284bd5f50cd121f9a",
+      "sourceName": "contracts/AhmadAbdulRehman_SupplyChain.sol",
+      "solcConfig": {
+        "version": "0.8.24",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.24"
+      ],
+      "artifacts": [
+        "AhmadAbdulRehman_SupplyChain"
+      ]
+    }
+  }
+}
